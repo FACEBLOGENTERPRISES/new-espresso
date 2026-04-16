@@ -1,0 +1,226 @@
+/* style.css */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f5f2;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #3e2723;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #ffcc80;
+}
+
+/* Hero */
+.hero {
+    height: 60vh;
+    background: url('download.jpg') no-repeat center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffa726;
+    padding: 10px;
+}
+
+.hero-text h2 {
+    font-size: 26px;
+}
+
+.hero-text p {
+    font-size: 14px;
+}
+
+.btn {
+    padding: 8px 15px;
+    border: none;
+    background: #ffcc80;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ffa726;
+}
+
+/* Cards */
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* About */
+.about {
+    padding: 15px;
+    text-align: center;
+}
+
+/* Section Background Image */
+.drinks, .hours, .reviews {
+    background-image: url('download2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+/* Drinks */
+.drinks {
+    padding: 30px;
+    text-align: center;
+    color: #ffa726;
+}
+
+.drink-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.drink {
+    background: white;
+    padding: 10px;
+    width: 180px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.drink img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.drink:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Hours */
+.hours {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Reviews */
+.reviews {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Mobile improvements (fix) */
+
+/* Make layout truly responsive */
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        height: 50vh;
+    }
+
+    .hero-text h2 {
+        font-size: 22px;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+    .btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Tablets and above */
+@media (min-width: 600px) {
+    .features {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        width: 220px;
+    }
+
+    .hero-text h2 {
+        font-size: 34px;
+    }
+}
